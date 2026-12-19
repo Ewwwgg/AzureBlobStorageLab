@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.azurite/
+.env
+.env.*
+*.log
+*.user
+.DS_Store
